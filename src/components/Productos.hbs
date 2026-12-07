@@ -1,0 +1,45 @@
+<section class="productos">
+    <div class="productos-hero">
+        <span class="productos-etiqueta">NUESTRO CATÁLOGO</span>
+        <h1>Conecta tu mundo con Alkaravision</h1>
+        <p>Encuentra los accesorios y equipos tecnológicos
+            que necesitas para disfrutar de una mejor conexión.</p>
+    </div>
+
+    <div class="productos-contenedor">
+        <div class="productos-titulo">
+            <div>
+                <h2>Nuestros productos</h2>
+                <p>Equipos y accesorios disponibles</p>
+            </div>
+            <span class="productos-contador">
+                {{productos.length}} productos
+            </span>
+        </div>
+
+        <div class="productos-grid">
+            {{#each productos}}
+            <article class="producto-card">
+                <div class="producto-imagen">
+                    <i class="{{icono}}"></i>
+                </div>
+
+                <span class="producto-etiqueta">{{etiqueta}}</span>
+
+                <div class="producto-info">
+                    <h3>{{nombre}}</h3>
+                    <p>{{descripcion}}</p>
+
+                    <div class="producto-footer">
+                        <strong>{{precio}}</strong>
+                        <a href="carrito.html" class="producto-boton">
+                            <i class="fa-solid fa-cart-plus"></i>
+                            Ver carrito
+                        </a>
+                    </div>
+                </div>
+            </article>
+            {{/each}}
+        </div>
+    </div>
+</section>
