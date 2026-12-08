@@ -71,7 +71,7 @@
     }
 
     p {
-        color: #64748b;
+        color: @slate;
         line-height: 1.8;
     }
 }
@@ -218,7 +218,7 @@
     }
 
     p {
-        color: #64748b;
+        color: @slate;
         line-height: 1.8;
         font-size: 15px;
     }
@@ -361,7 +361,7 @@
 
     p {
         line-height: 1.9;
-        color: #64748b;
+        color: @slate;
     }
 }
 
@@ -412,7 +412,7 @@
     p {
         max-width: 480px;
         margin: 0 auto 25px;
-        color: #64748b;
+        color: @slate;
         line-height: 1.8;
     }
 }
@@ -563,7 +563,7 @@
     textarea {
         width: 100%;
         padding: 14px 16px;
-        border: 1px solid #dce4ed;
+        border: 1px solid @border;
         border-radius: 10px;
         font-family: inherit;
         font-size: 14px;
@@ -576,7 +576,7 @@
         }
 
         &[aria-invalid="true"] {
-            border-color: #dc3545;
+            border-color: @danger;
         }
     }
 
@@ -595,11 +595,11 @@
 
     .login-message {
         &.is-success {
-            color: #198754;
+            color: @success;
         }
 
         &.is-error {
-            color: #dc3545;
+            color: @danger;
         }
     }
 }

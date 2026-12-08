@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Regístrate como cliente de Alkaravision y solicita tu servicio de internet y televisión por cable.">
+<meta name="keywords" content="Alkaravision, registro, nuevo cliente, internet">
+<meta name="author" content="Alkaravision">
+<meta name="theme-color" content="#071b38">
+<meta property="og:title" content="Registro de clientes | Alkaravision">
+<meta property="og:description" content="Regístrate como cliente de Alkaravision y solicita tu servicio de internet y televisión por cable.">
+<meta property="og:type" content="website">
+<title>Registro de clientes | Alkaravision</title>
+<link rel="icon" type="image/jpeg" href="src/assets/img/logo/logo.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+{{> Header}}
+<main class="login-page" id="contenido-principal">
+<section class="login-container register-container" aria-labelledby="titulo-registro">
+<div class="login-info">
+<img src="src/assets/img/logo/logo.jpeg" alt="Logotipo de Alkaravision" class="login-logo" width="85" height="85">
+<span class="login-tag">NUEVOS CLIENTES</span>
+<h1 id="titulo-registro">Únete a <span>Alkaravision</span></h1>
+<p>Crea tu cuenta, elige tu plan y administra tus servicios desde tu panel de cliente.</p>
+<div class="login-benefits">
+<div><i class="fa-solid fa-user-plus" aria-hidden="true"></i><span>Registro en un minuto</span></div>
+<div><i class="fa-solid fa-gauge" aria-hidden="true"></i><span>Panel de cliente</span></div>
+<div><i class="fa-solid fa-headset" aria-hidden="true"></i><span>Atención personalizada</span></div>
+</div>
+</div>
+<div class="login-form-container">
+<div class="form-heading">
+<span>NUEVO CLIENTE</span>
+<h2>Crear cuenta</h2>
+<p>Completa tus datos para registrarte.</p>
+</div>
+<form id="registerForm" novalidate>
+<div class="form-grid">
+<div class="form-group">
+<label for="nombre">Nombre completo</label>
+<div class="input-container">
+<i class="fa-regular fa-user" aria-hidden="true"></i>
+<input type="text" id="nombre" name="nombre" placeholder="Tu nombre" autocomplete="name" aria-describedby="nombreError" required >
+</div>
+<small class="error-message" id="nombreError" role="alert"></small>
+</div>
+<div class="form-group">
+<label for="email">Correo electrónico</label>
+<div class="input-container">
+<i class="fa-regular fa-envelope" aria-hidden="true"></i>
+<input type="email" id="email" name="email" placeholder="ejemplo@correo.com" autocomplete="email" aria-describedby="emailError" required >
+</div>
+<small class="error-message" id="emailError" role="alert"></small>
+</div>
+<div class="form-group">
+<label for="telefono">Teléfono</label>
+<div class="input-container">
+<i class="fa-solid fa-phone" aria-hidden="true"></i>
+<input type="tel" id="telefono" name="telefono" placeholder="9999-9999" autocomplete="tel" aria-describedby="telefonoError" required >
+</div>
+<small class="error-message" id="telefonoError" role="alert"></small>
+</div>
+<div class="form-group">
+<label for="comunidad">Comunidad</label>
+<div class="input-container">
+<i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+<select id="comunidad" name="comunidad" aria-describedby="comunidadError" required>
+<option value="">Selecciona</option>
+<option>San Lucas</option>
+<option>Morolica</option>
+<option>San Antonio de Flores</option>
+<option>Yauyupe</option>
+<option>Maraita</option>
+<option>Mandasta</option>
+<option>Manzaragua</option>
+</select>
+</div>
+<small class="error-message" id="comunidadError" role="alert"></small>
+</div>
+<div class="form-group">
+<label for="direccion">Dirección</label>
+<div class="input-container">
+<i class="fa-solid fa-house" aria-hidden="true"></i>
+<input type="text" id="direccion" name="direccion" placeholder="Barrio / colonia / referencia" autocomplete="street-address" aria-describedby="direccionError" required >
+</div>
+<small class="error-message" id="direccionError" role="alert"></small>
+</div>
+<div class="form-group">
+<label for="plan">Plan de interés</label>
+<div class="input-container">
+<i class="fa-solid fa-wifi" aria-hidden="true"></i>
+<select id="plan" name="plan" aria-describedby="planError" required>
+<option value="">Selecciona</option>
+<option>Internet Residencial</option>
+<option>Internet + Cable</option>
+<option>Internet para Negocios</option>
+</select>
+</div>
+<small class="error-message" id="planError" role="alert"></small>
+</div>
+<div class="form-group">
+<label for="password">Contraseña</label>
+<div class="input-container">
+<i class="fa-solid fa-lock" aria-hidden="true"></i>
+<input type="password" id="password" name="password" placeholder="Mínimo 8 caracteres" autocomplete="new-password" aria-describedby="passwordError" required >
+</div>
+<small class="error-message" id="passwordError" role="alert"></small>
+</div>
+<div class="form-group">
+<label for="confirmar">Confirmar contraseña</label>
+<div class="input-container">
+<i class="fa-solid fa-lock" aria-hidden="true"></i>
+<input type="password" id="confirmar" name="confirmar" placeholder="Repite tu contraseña" autocomplete="new-password" aria-describedby="confirmarError" required >
+</div>
+<small class="error-message" id="confirmarError" role="alert"></small>
+</div>
+</div>
+<label class="remember-option terms">
+<input type="checkbox" id="terminos" name="terminos" aria-describedby="terminosError" required>
+<span>Acepto ser contactado por Alkaravision para gestionar mi servicio.</span>
+</label>
+<small class="error-message" id="terminosError" role="alert"></small>
+<button type="submit" class="login-button">Crear cuenta <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+<p class="login-message" id="registerMessage" role="status" aria-live="polite"></p>
+</form>
+<p class="login-register">¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p>
+</div>
+</section>
+</main>
+{{> Footer}}
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

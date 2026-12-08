@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Panel de empleados de Alkaravision para atender solicitudes de ayuda de los clientes.">
+<meta name="keywords" content="Alkaravision, empleados, solicitudes de ayuda">
+<meta name="author" content="Alkaravision">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#071b38">
+<meta property="og:title" content="Panel de empleados | Alkaravision">
+<meta property="og:description" content="Panel de empleados de Alkaravision para atender solicitudes de ayuda de los clientes.">
+<meta property="og:type" content="website">
+<title>Panel de empleados | Alkaravision</title>
+<link rel="icon" type="image/jpeg" href="src/assets/img/logo/logo.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+{{> Header}}
+<main id="contenido-principal">
+<section class="page-hero dash-hero" aria-labelledby="titulo-empleado">
+<div class="container">
+<span class="page-tag">PANEL DE EMPLEADOS</span>
+<h1 id="titulo-empleado">Hola, <span id="staffNombre">empleado</span></h1>
+<p>Estas son las solicitudes de ayuda enviadas por los clientes.</p>
+</div>
+</section>
+
+<section class="container dash-section" id="staffApp">
+<div class="panel-bar">
+<h2>Solicitudes de ayuda</h2>
+<button type="button" class="logout-button logout-inline" id="logoutButton"><i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i> Cerrar sesión</button>
+</div>
+
+<div class="dash-stats">
+<article class="dash-stat"><i class="fa-solid fa-inbox" aria-hidden="true"></i><div><span>Total</span><strong id="statTotal">0</strong></div></article>
+<article class="dash-stat"><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><div><span>Pendientes</span><strong id="statEstado0">0</strong></div></article>
+<article class="dash-stat"><i class="fa-solid fa-screwdriver-wrench" aria-hidden="true"></i><div><span>En proceso</span><strong id="statEstado1">0</strong></div></article>
+<article class="dash-stat"><i class="fa-solid fa-circle-check" aria-hidden="true"></i><div><span>Resueltas</span><strong id="statEstado2">0</strong></div></article>
+</div>
+
+<div class="toolbar">
+<label class="sr-only" for="busqueda">Buscar solicitud</label>
+<input type="search" id="busqueda" placeholder="Buscar por cliente, tipo o texto">
+<label class="sr-only" for="filtroEstado">Filtrar por estado</label>
+<select id="filtroEstado">
+<option value="">Todos los estados</option>
+<option>Pendiente</option>
+<option>En proceso</option>
+<option>Resuelta</option>
+</select>
+</div>
+
+<div class="table-wrap">
+<table class="data-table">
+<caption class="sr-only">Solicitudes de ayuda de los clientes</caption>
+<thead><tr><th scope="col">Fecha</th><th scope="col">Cliente</th><th scope="col">Tipo</th><th scope="col">Solicitud</th><th scope="col">Estado</th><th scope="col">Atendido por</th><th scope="col">Acción</th></tr></thead>
+<tbody id="ticketsBody"></tbody>
+</table>
+</div>
+</section>
+</main>
+{{> Footer}}
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

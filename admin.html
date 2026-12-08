@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Panel de administración de Alkaravision: clientes, pagos, solicitudes y empleados.">
+<meta name="keywords" content="Alkaravision, administrador, clientes, pagos">
+<meta name="author" content="Alkaravision">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#071b38">
+<meta property="og:title" content="Panel de administración | Alkaravision">
+<meta property="og:description" content="Panel de administración de Alkaravision: clientes, pagos, solicitudes y empleados.">
+<meta property="og:type" content="website">
+<title>Panel de administración | Alkaravision</title>
+<link rel="icon" type="image/jpeg" href="src/assets/img/logo/logo.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body>
+{{> Header}}
+<main id="contenido-principal">
+<section class="page-hero dash-hero" aria-labelledby="titulo-admin">
+<div class="container">
+<span class="page-tag">ADMINISTRACIÓN</span>
+<h1 id="titulo-admin">Panel del <span>administrador</span></h1>
+<p>Controla clientes, pagos, solicitudes de ayuda y empleados. Mes en curso: <strong id="mesActualTexto">-</strong>.</p>
+</div>
+</section>
+
+<section class="container dash-section" id="adminApp">
+<div class="panel-bar">
+<h2>Resumen general</h2>
+<button type="button" class="logout-button logout-inline" id="logoutButton"><i class="fa-solid fa-right-from-bracket" aria-hidden="true"></i> Cerrar sesión</button>
+</div>
+
+<div class="admin-stats">
+<article class="dash-stat"><i class="fa-solid fa-users" aria-hidden="true"></i><div><span>Clientes</span><strong id="statClientes">0</strong></div></article>
+<article class="dash-stat"><i class="fa-solid fa-circle-check" aria-hidden="true"></i><div><span>Activos</span><strong id="statActivos">0</strong></div></article>
+<article class="dash-stat"><i class="fa-solid fa-user-clock" aria-hidden="true"></i><div><span>Por activar</span><strong id="statPendientes">0</strong></div></article>
+<article class="dash-stat"><i class="fa-solid fa-user-slash" aria-hidden="true"></i><div><span>Suspendidos</span><strong id="statSuspendidos">0</strong></div></article>
+<article class="dash-stat"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i><div><span>Activos al día</span><strong id="statAlDia">0</strong></div></article>
+<article class="dash-stat"><i class="fa-solid fa-sack-dollar" aria-hidden="true"></i><div><span>Ingresos del mes</span><strong id="statIngresos">0</strong></div></article>
+<article class="dash-stat"><i class="fa-solid fa-life-ring" aria-hidden="true"></i><div><span>Solicitudes abiertas</span><strong id="statAbiertas">0</strong></div></article>
+</div>
+
+<p class="panel-status" id="adminStatus" role="status" aria-live="polite"></p>
+
+<div class="admin-tabs" role="tablist" aria-label="Secciones del panel">
+<button type="button" role="tab" id="tab-clientes" aria-selected="true" aria-controls="panel-clientes">Clientes y pagos</button>
+<button type="button" role="tab" id="tab-solicitudes" aria-selected="false" aria-controls="panel-solicitudes">Solicitudes de ayuda</button>
+<button type="button" role="tab" id="tab-empleados" aria-selected="false" aria-controls="panel-empleados">Empleados</button>
+</div>
+
+<div id="panel-clientes" role="tabpanel" aria-labelledby="tab-clientes">
+<div class="toolbar">
+<label class="sr-only" for="busquedaCliente">Buscar cliente</label>
+<input type="search" id="busquedaCliente" placeholder="Buscar por nombre, correo o comunidad">
+<label class="sr-only" for="filtroEstadoCliente">Estado del cliente</label>
+<select id="filtroEstadoCliente"><option value="">Todos los estados</option></select>
+<label class="sr-only" for="filtroPago">Pago del mes</label>
+<select id="filtroPago"><option value="">Pago: todos</option><option>Al día</option><option>Pendiente</option></select>
+<button type="button" class="btn-sm outline" id="cargarDemo">Cargar datos de ejemplo</button>
+<button type="button" class="btn-sm danger" id="borrarDemo">Quitar ejemplos</button>
+</div>
+<div class="table-wrap">
+<table class="data-table">
+<caption class="sr-only">Clientes registrados y estado de pago</caption>
+<thead><tr><th scope="col">Cliente</th><th scope="col">Comunidad</th><th scope="col">Plan</th><th scope="col">Estado</th><th scope="col">Pago del mes</th><th scope="col">Último pago</th><th scope="col">Acciones</th></tr></thead>
+<tbody id="clientesBody"></tbody>
+</table>
+</div>
+</div>
+
+<div id="panel-solicitudes" role="tabpanel" aria-labelledby="tab-solicitudes" hidden>
+<div class="toolbar">
+<label class="sr-only" for="filtroTicket">Estado de la solicitud</label>
+<select id="filtroTicket"><option value="">Todos los estados</option></select>
+</div>
+<div class="table-wrap">
+<table class="data-table">
+<caption class="sr-only">Solicitudes de ayuda de los clientes</caption>
+<thead><tr><th scope="col">Fecha</th><th scope="col">Cliente</th><th scope="col">Tipo</th><th scope="col">Solicitud</th><th scope="col">Estado</th><th scope="col">Atendido por</th><th scope="col">Acción</th></tr></thead>
+<tbody id="ticketsBody"></tbody>
+</table>
+</div>
+</div>
+
+<div id="panel-empleados" role="tabpanel" aria-labelledby="tab-empleados" hidden>
+<div class="admin-split">
+<article class="dash-card">
+<h2><i class="fa-solid fa-user-plus" aria-hidden="true"></i> Crear empleado</h2>
+<form id="formEmpleado" novalidate>
+<div class="form-group"><label for="empNombre">Nombre completo</label><input type="text" id="empNombre" autocomplete="off" required></div>
+<div class="form-group"><label for="empUsuario">Usuario</label><input type="text" id="empUsuario" autocomplete="off" required></div>
+<div class="form-group"><label for="empPassword">Contraseña inicial</label><input type="password" id="empPassword" autocomplete="new-password" required></div>
+<button type="submit" class="login-button">Crear empleado</button>
+<p class="error-message" id="empleadoError" role="alert"></p>
+</form>
+</article>
+<div class="table-wrap">
+<table class="data-table">
+<caption class="sr-only">Empleados con acceso al sistema</caption>
+<thead><tr><th scope="col">Nombre</th><th scope="col">Usuario</th><th scope="col">Creado</th><th scope="col">Acciones</th></tr></thead>
+<tbody id="empleadosBody"></tbody>
+</table>
+</div>
+</div>
+</div>
+
+<dialog id="dlgPago" class="modal" aria-labelledby="dlgPagoTitulo">
+<form id="formPago" method="dialog" novalidate>
+<h2 id="dlgPagoTitulo">Registrar pago</h2>
+<p class="modal-sub" id="pagoCliente"></p>
+<div class="form-group"><label for="pagoMes">Mes que se paga</label><input type="month" id="pagoMes" required></div>
+<div class="form-group"><label for="pagoMonto">Monto (L)</label><input type="number" id="pagoMonto" min="1" step="0.01" required></div>
+<p class="error-message" id="pagoError" role="alert"></p>
+<div class="modal-actions"><button type="button" class="btn-sm outline" data-close>Cancelar</button><button type="submit" class="btn-sm">Guardar pago</button></div>
+</form>
+</dialog>
+
+<dialog id="dlgEditar" class="modal" aria-labelledby="dlgEditarTitulo">
+<form id="formEditar" method="dialog">
+<h2 id="dlgEditarTitulo">Editar cliente</h2>
+<p class="modal-sub" id="editarCliente"></p>
+<div class="form-group"><label for="editarPlan">Plan</label><select id="editarPlan"></select></div>
+<div class="form-group"><label for="editarEstado">Estado del servicio</label><select id="editarEstado"></select></div>
+<div class="modal-actions"><button type="button" class="btn-sm outline" data-close>Cancelar</button><button type="submit" class="btn-sm">Guardar</button></div>
+</form>
+</dialog>
+
+<dialog id="dlgPass" class="modal" aria-labelledby="dlgPassTitulo">
+<form id="formPass" method="dialog" novalidate>
+<h2 id="dlgPassTitulo">Cambiar contraseña</h2>
+<p class="modal-sub">Empleado: <strong id="passUsuario"></strong></p>
+<div class="form-group"><label for="nuevaPass">Nueva contraseña</label><input type="password" id="nuevaPass" autocomplete="new-password" required></div>
+<p class="error-message" id="passError" role="alert"></p>
+<div class="modal-actions"><button type="button" class="btn-sm outline" data-close>Cancelar</button><button type="submit" class="btn-sm">Guardar</button></div>
+</form>
+</dialog>
+</section>
+</main>
+{{> Footer}}
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
