@@ -1,28 +1,90 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Planes | Alkaravision</title>
-    <link rel="icon" type="image/jpeg" href="src/assets/img/logo/logo.jpeg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="src/less/style.less" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Planes - Alkaravision</title>
+  <link rel="stylesheet" href="/src/less/style.less" />
 </head>
-
 <body>
-    {{>Header planes_class="active"}}
+  {{> Header activePlanes=true }}
 
-    <main>
-        planes
-    </main>
+  <main>
+    <section class="planes-hero">
+      <div class="container">
+        <h1>Nuestros Planes</h1>
+        <p>Internet de alta velocidad para hogares, negocios y empresas. Elige el que mejor se adapte a ti.</p>
+      </div>
+    </section>
 
-    {{>Footer}}
+    <section class="planes-grid-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="subtitle">Planes de Internet</span>
+          <h2>Elige el plan perfecto para ti</h2>
+          <p>Todos incluyen instalación rápida y soporte técnico.</p>
+        </div>
 
-    <script type="module" src="src/main.js"></script>
+        <div class="planes-cards">
+          {{#each planes}}
+          <article class="plan-card {{#if destacado}}destacado{{/if}}">
+            {{#if destacado}}
+            <div class="ribbon">Más Vendido</div>
+            {{/if}}
+            
+            <h3 class="plan-nombre">{{nombre}}</h3>
+            <div class="plan-velocidad">
+              <span class="numero">{{velocidad}}</span>
+              <span class="unidad">Mbps</span>
+            </div>
+
+            <ul class="plan-beneficios">
+              {{#each beneficios}}
+              <li>
+                <span class="check">✓</span> {{this}}
+              </li>
+              {{/each}}
+            </ul>
+
+            <div class="plan-precio">
+              <span class="moneda">L</span> {{precio}}
+            </div>
+
+            <button class="btn-contratar" data-plan="{{nombre}}" data-precio="{{precio}}">
+              Contratar
+            </button>
+          </article>
+          {{/each}}
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="subtitle">Preguntas frecuentes</span>
+          <h2>Antes de contratar</h2>
+        </div>
+
+        <div class="faq-accordion">
+          {{#each faqs}}
+          <div class="faq-item">
+            <button class="faq-question" type="button" aria-expanded="false">
+              <span>{{pregunta}}</span>
+              <span class="faq-icon">⌄</span>
+            </button>
+            <div class="faq-answer">
+              <p>{{respuesta}}</p>
+            </div>
+          </div>
+          {{/each}}
+        </div>
+      </div>
+    </section>
+  </main>
+
+  {{> Footer }}
+
+  <script type="module" src="/src/js/planes.js"></script>
 </body>
-
 </html>

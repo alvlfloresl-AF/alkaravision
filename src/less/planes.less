@@ -1,0 +1,272 @@
+@azul-oscuro: #081833;
+@azul-primario: #0072e5;
+@azul-cyan: #00b4f0;
+@gris-fondo: #f4f7fb;
+@texto-oscuro: #111827;
+@texto-gris: #6b7280;
+@amarillo-badge: #facc15;
+@verde-check: #22c55e;
+
+.planes-hero {
+  background: linear-gradient(180deg, @azul-oscuro 0%, @azul-primario 100%);
+  color: #ffffff;
+  text-align: center;
+  padding: 5rem 1.5rem;
+
+  h1 {
+    font-size: 2.75rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+  }
+
+  p {
+    max-width: 600px;
+    margin: 0 auto;
+    font-size: 1.05rem;
+    opacity: 0.9;
+  }
+}
+
+.planes-grid-section {
+  padding: 4.5rem 1.5rem;
+  background-color: #ffffff;
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 3.5rem;
+
+    .subtitle {
+      color: @azul-cyan;
+      font-weight: 700;
+      font-size: 0.9rem;
+      display: block;
+      margin-bottom: 0.5rem;
+    }
+
+    h2 {
+      font-size: 2.25rem;
+      color: @texto-oscuro;
+      font-weight: 800;
+      margin-bottom: 0.5rem;
+    }
+
+    p {
+      color: @texto-gris;
+    }
+  }
+
+  .planes-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
+    align-items: center;
+
+    @media (max-width: 900px) {
+      grid-template-columns: 1fr;
+      max-width: 420px;
+    }
+  }
+
+  .plan-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 2.5rem 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.25s ease;
+
+    &:hover {
+      transform: translateY(-6px);
+    }
+
+    .plan-nombre {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: @texto-oscuro;
+      margin-bottom: 1rem;
+    }
+
+    .plan-velocidad {
+      color: @azul-primario;
+      font-weight: 800;
+      margin-bottom: 1.75rem;
+
+      .numero {
+        font-size: 3rem;
+        line-height: 1;
+      }
+
+      .unidad {
+        font-size: 1.1rem;
+        margin-left: 2px;
+      }
+    }
+
+    .plan-beneficios {
+      list-style: none;
+      padding: 0;
+      margin: 0 auto 2rem;
+      text-align: left;
+      max-width: 210px;
+
+      li {
+        padding: 0.5rem 0;
+        color: #374151;
+        font-size: 0.95rem;
+        display: flex;
+        align-items: center;
+        gap: 0.6rem;
+
+        .check {
+          color: @verde-check;
+          font-weight: bold;
+        }
+      }
+    }
+
+    .plan-precio {
+      font-size: 2.1rem;
+      font-weight: 800;
+      color: @azul-primario;
+      margin-bottom: 1.5rem;
+    }
+
+    .btn-contratar {
+      width: 100%;
+      padding: 0.85rem 1.5rem;
+      border: none;
+      border-radius: 999px;
+      background-color: @azul-cyan;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: background-color 0.2s ease;
+
+      &:hover {
+        background-color: darken(@azul-cyan, 8%);
+      }
+    }
+
+    &.destacado {
+      background: linear-gradient(180deg, @azul-primario 0%, @azul-cyan 100%);
+      color: #ffffff;
+      padding: 3.25rem 2rem;
+      box-shadow: 0 18px 40px rgba(0, 114, 229, 0.28);
+
+      .plan-nombre,
+      .plan-velocidad,
+      .plan-precio,
+      .plan-beneficios li {
+        color: #ffffff;
+      }
+
+      .btn-contratar {
+        background-color: lighten(@azul-cyan, 8%);
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+
+        &:hover {
+          background-color: #ffffff;
+          color: @azul-primario;
+        }
+      }
+
+      .ribbon {
+        position: absolute;
+        top: 22px;
+        right: -34px;
+        background-color: @amarillo-badge;
+        color: @texto-oscuro;
+        font-size: 0.72rem;
+        font-weight: 800;
+        padding: 0.3rem 2.5rem;
+        transform: rotate(45deg);
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+      }
+    }
+  }
+}
+
+.faq-section {
+  background-color: @gris-fondo;
+  padding: 4.5rem 1.5rem;
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 2.5rem;
+
+    .subtitle {
+      color: @azul-cyan;
+      font-weight: 700;
+      font-size: 0.9rem;
+      display: block;
+      margin-bottom: 0.4rem;
+    }
+
+    h2 {
+      font-size: 2.1rem;
+      font-weight: 800;
+      color: @texto-oscuro;
+    }
+  }
+
+  .faq-accordion {
+    max-width: 720px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .faq-item {
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    overflow: hidden;
+
+    .faq-question {
+      width: 100%;
+      padding: 1.25rem 1.5rem;
+      background: none;
+      border: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 1rem;
+      font-weight: 700;
+      color: @texto-oscuro;
+      cursor: pointer;
+      text-align: left;
+
+      .faq-icon {
+        color: @azul-cyan;
+        font-size: 1.3rem;
+        transition: transform 0.25s ease;
+      }
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      padding: 0 1.5rem;
+      color: @texto-gris;
+      font-size: 0.95rem;
+      line-height: 1.5;
+      transition: all 0.25s ease;
+    }
+
+    &.active {
+      .faq-icon {
+        transform: rotate(180deg);
+      }
+      .faq-answer {
+        max-height: 200px;
+        padding-bottom: 1.25rem;
+      }
+    }
+  }
+}

@@ -1,5 +1,6 @@
 import productos from './productos.js';
 import carrito from './carrito.js';
+import { planesData } from './planes.js';
 
 const getPageContext = (pagePath) => {
     console.log("Page Path to Provide:", pagePath);
@@ -16,6 +17,13 @@ const getPageContext = (pagePath) => {
         case '/carrito.html':
             pageData = {
                 carrito: carrito
+            };
+            break;
+
+        case '/planes.html':
+            pageData = {
+                planes: planesData.planes,
+                faqs: planesData.faqs
             };
             break;
     }
