@@ -1,57 +1,60 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Cobertura - Alkaravision</title>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
-  <link rel="stylesheet" href="/src/less/style.less" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Consulta las comunidades donde Alkaravision ofrece internet y televisión por cable.">
+<meta name="keywords" content="Alkaravision, cobertura, San Lucas, Morolica, internet">
+<meta name="author" content="Alkaravision">
+<meta name="theme-color" content="#051937">
+<meta property="og:title" content="Cobertura | Alkaravision">
+<meta property="og:description" content="Consulta las comunidades donde Alkaravision ofrece internet y televisión por cable.">
+<meta property="og:type" content="website">
+<title>Cobertura | Alkaravision</title>
+<link rel="icon" type="image/jpeg" href="src/assets/img/logo/logo.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
-  {{>Header activeCobertura=true}}
-
-  <main class="cobertura-page">
-    <section class="cobertura-hero">
-      <div class="container">
-        <h1>Cobertura</h1>
-        <p>Estamos expandiendo nuestra red cada mes. Revisa si ya llegamos a tu comunidad.</p>
-      </div>
+{{> Header cobertura_class="active"}}
+<main id="contenido-principal">
+    <section class="page-hero" aria-labelledby="titulo-cobertura">
+        <div class="container">
+            <span class="page-tag">DÓNDE ESTAMOS</span>
+            <h1 id="titulo-cobertura">Cobertura de nuestros servicios</h1>
+            <p>Conoce las comunidades donde Alkaravision lleva internet y televisión por cable.</p>
+        </div>
     </section>
 
-    <section class="cobertura-zonas">
-      <div class="container">
-        <div class="cobertura-encabezado">
-          <span class="cobertura-kicker">{{subtituloSeccion}}</span>
-          <h2>{{tituloSeccion}}</h2>
+    <section class="container section-block" aria-labelledby="titulo-zonas">
+        <div class="section-heading">
+            <span>NUESTRAS ZONAS</span>
+            <h2 id="titulo-zonas">Comunidades con servicio</h2>
+            <p>Si tu comunidad no aparece en la lista, escríbenos y consultamos disponibilidad.</p>
         </div>
 
-        <div class="cobertura-layout">
-          <div class="cobertura-media">
-            <img src="{{imagenUrl}}" alt="{{imagenAlt}}" />
-          </div>
-
-          <div class="cobertura-panel">
-            <h3>{{tituloLista}}</h3>
-            <ul class="lista-zonas">
-              {{#each zonas}}
-              <li>
-                <i class="fa-solid fa-location-dot"></i>
-                <span>{{nombre}}</span>
-              </li>
-              {{/each}}
-            </ul>
-            <button type="button" class="btn-consultar-zona" id="btnConsultarZona">
-              {{textoBoton}}
-            </button>
-          </div>
+        <div class="coverage-grid">
+            <article class="coverage-card"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><h3>San Lucas</h3><p>Sede principal</p></article>
+            <article class="coverage-card"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><h3>Morolica</h3><p>Servicio disponible</p></article>
+            <article class="coverage-card"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><h3>San Antonio de Flores</h3><p>Servicio disponible</p></article>
+            <article class="coverage-card"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><h3>Yauyupe</h3><p>Servicio disponible</p></article>
+            <article class="coverage-card"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><h3>Maraita</h3><p>Servicio disponible</p></article>
+            <article class="coverage-card"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><h3>Mandasta</h3><p>Servicio disponible</p></article>
+            <article class="coverage-card"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><h3>Manzaragua</h3><p>Servicio disponible</p></article>
         </div>
-      </div>
     </section>
-  </main>
 
-  {{>Footer}}
-
-  <script type="module" src="/src/js/cobertura.js"></script>
+    <section class="page-cta">
+        <div class="container">
+            <h2>¿Tu comunidad no aparece?</h2>
+            <p>Comunícate con nosotros y verificamos si podemos llegar hasta ti.</p>
+            <a href="contacto.html" class="cta-button">Consultar cobertura <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </section>
+</main>
+{{> Footer}}
+<script type="module" src="src/main.js"></script>
 </body>
 </html>

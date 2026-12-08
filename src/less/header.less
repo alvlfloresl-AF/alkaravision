@@ -1,3 +1,4 @@
+
 header {
     position: fixed;
     top: 0;
@@ -6,12 +7,14 @@ header {
     z-index: 999;
     background-color: rgba(5, 25, 55, 0.92);
     backdrop-filter: blur(15px);
+
     .container {
         .flex();
         justify-content: space-between;
         align-items: center;
         height: @header-height;
     }
+
     .logo {
         img {
             width: 70px;
@@ -29,11 +32,14 @@ header {
         width: 100%;
         padding: 10px 5% 25px;
         background-color: rgba(5, 25, 55, 0.97);
+
         &.open {
             display: block;
         }
+
         ul {
             .flex-col();
+
             li {
                 a {
                     display: block;
@@ -43,6 +49,7 @@ header {
                     font-size: 16px;
                     font-weight: 500;
                     transition: 0.3s;
+
                     &:hover,
                     &.active {
                         color: @celeste;
@@ -51,15 +58,18 @@ header {
             }
         }
     }
+
     .acciones {
         .flex();
         align-items: center;
         gap: 20px;
+
         a {
             position: relative;
             color: @blanco;
             font-size: 22px;
         }
+
         .cart {
             span {
                 .absolute();
@@ -74,6 +84,7 @@ header {
                 font-size: 11px;
             }
         }
+
         .menu {
             background: none;
             border: none;
@@ -84,16 +95,18 @@ header {
         }
     }
 
-    @media (min-width: @breaks[desktop]) {
+    @media (min-width: @break-desktop) {
         .navbar {
             display: block;
             position: static;
             width: auto;
             padding: 0;
             background-color: transparent;
+
             ul {
                 .flex-row();
                 gap: 35px;
+
                 li {
                     a {
                         display: inline;
@@ -103,6 +116,7 @@ header {
                 }
             }
         }
+
         .acciones {
             .menu {
                 display: none;

@@ -1,28 +1,156 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Conoce Alkaravision, nuestros servicios de internet y televisión por cable, nuestra misión y compromiso con nuestros clientes.">
+    <meta name="keywords" content="Alkaravision, nosotros, internet, televisión por cable, telecomunicaciones">
+    <meta name="author" content="Alkaravision">
+    <meta name="theme-color" content="#051937">
+
+    <meta property="og:title" content="Nosotros | Alkaravision">
+    <meta property="og:description" content="Conoce más sobre Alkaravision y nuestro compromiso de mantenerte conectado.">
+    <meta property="og:type" content="website">
+
     <title>Nosotros | Alkaravision</title>
-    <link rel="icon" type="image/jpeg" href="src/assets/img/logo/logo.jpeg" />
+
+    <link rel="icon" type="image/jpeg" href="src/assets/img/logo/logo.jpeg">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="src/less/style.less" />
+
 </head>
 
 <body>
-    {{>Header nosotros_class="active"}}
 
-    <main>
-        nosotros
+    {{> Header nosotros_class="active"}}
+
+    <main id="contenido-principal">
+
+        <section class="about-hero" aria-labelledby="titulo-nosotros">
+
+            <div class="container">
+
+                <span class="about-tag">CONÓCENOS</span>
+
+                <h1 id="titulo-nosotros">
+                    Conectamos personas, acercamos oportunidades
+                </h1>
+
+                <p>
+                    En Alkaravision trabajamos para ofrecer soluciones de
+                    conectividad y entretenimiento que permitan a nuestros
+                    clientes mantenerse comunicados y disfrutar de sus
+                    contenidos favoritos.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="about-content container">
+
+            <div class="about-section">
+
+                <span class="section-tag">QUIÉNES SOMOS</span>
+
+                <h2>Conoce Alkaravision</h2>
+
+                <p>
+                    Alkaravision es una empresa orientada a brindar servicios
+                    de internet y televisión por cable, buscando facilitar
+                    la comunicación, el acceso a la información y el
+                    entretenimiento de sus usuarios.
+                </p>
+
+            </div>
+
+            <div class="about-cards">
+
+                <article class="about-card">
+
+                    <div class="about-icon">
+                        <i class="fa-solid fa-bullseye" aria-hidden="true"></i>
+                    </div>
+
+                    <h2>Nuestra misión</h2>
+
+                    <p>
+                        Brindar servicios de conectividad y entretenimiento
+                        que respondan a las necesidades de nuestros clientes,
+                        mediante una atención responsable y cercana.
+                    </p>
+
+                </article>
+
+                <article class="about-card">
+
+                    <div class="about-icon">
+                        <i class="fa-solid fa-eye" aria-hidden="true"></i>
+                    </div>
+
+                    <h2>Nuestra visión</h2>
+
+                    <p>
+                        Ser una empresa reconocida por su compromiso con
+                        la calidad del servicio, la innovación y la
+                        satisfacción de nuestros clientes.
+                    </p>
+
+                </article>
+
+                <article class="about-card">
+
+                    <div class="about-icon">
+                        <i class="fa-solid fa-handshake" aria-hidden="true"></i>
+                    </div>
+
+                    <h2>Nuestros valores</h2>
+
+                    <p>
+                        Responsabilidad, compromiso, respeto, confianza
+                        y atención al cliente son principios que orientan
+                        nuestro trabajo.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="about-cta">
+
+            <div class="container">
+
+                <h2>Conéctate con Alkaravision</h2>
+
+                <p>
+                    Estamos para ayudarte a encontrar la solución de
+                    conectividad que necesitas.
+                </p>
+
+                <a href="contacto.html" class="about-button">
+                    Contáctanos
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+
+            </div>
+
+        </section>
+
     </main>
 
-    {{>Footer}}
+    {{> Footer}}
 
     <script type="module" src="src/main.js"></script>
-</body>
 
+</body>
 </html>

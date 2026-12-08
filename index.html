@@ -1,28 +1,62 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Alkaravision | Internet &amp; Cable</title>
-    <link rel="icon" type="image/jpeg" href="src/assets/img/logo/logo.jpeg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="src/less/style.less" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Alkaravision ofrece servicios de internet de alta velocidad y televisión por cable para hogares y empresas.">
+<meta name="keywords" content="Alkaravision, internet, televisión por cable, telecomunicaciones">
+<meta name="author" content="Alkaravision">
+<meta name="theme-color" content="#051937">
+<meta property="og:title" content="Internet y Televisión por Cable | Alkaravision">
+<meta property="og:description" content="Alkaravision ofrece servicios de internet de alta velocidad y televisión por cable para hogares y empresas.">
+<meta property="og:type" content="website">
+<title>Internet y Televisión por Cable | Alkaravision</title>
+<link rel="icon" type="image/jpeg" href="src/assets/img/logo/logo.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
-
 <body>
-    {{>Header inicio_class="active"}}
+{{> Header inicio_class="active"}}
+<main id="contenido-principal">
+    <section class="home-hero" aria-labelledby="titulo-principal">
+        <div class="container home-hero-grid">
+            <div>
+                <span class="page-tag">INTERNET Y TELEVISIÓN</span>
+                <h1 id="titulo-principal">Bienvenido a <span>Alkaravision</span></h1>
+                <p>Internet y televisión por cable para mantenerte conectado, informado y disfrutar de tus contenidos favoritos.</p>
+                <div class="hero-actions">
+                    <a href="planes.html" class="cta-button">Ver planes <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                    <a href="contacto.html" class="ghost-button">Contáctanos</a>
+                </div>
+            </div>
+            <img src="src/assets/img/logo/logo.jpeg" alt="Logotipo de Alkaravision" class="home-hero-logo">
+        </div>
+    </section>
 
-    <main>
-        index
-    </main>
+    <section class="container section-block" aria-labelledby="titulo-servicios">
+        <div class="section-heading">
+            <span>LO QUE OFRECEMOS</span>
+            <h2 id="titulo-servicios">Servicios para tu hogar y negocio</h2>
+        </div>
+        <div class="feature-grid">
+            <article class="feature-card"><i class="fa-solid fa-wifi" aria-hidden="true"></i><h3>Internet</h3><p>Conectividad para trabajar, estudiar y entretenerte.</p></article>
+            <article class="feature-card"><i class="fa-solid fa-tv" aria-hidden="true"></i><h3>Televisión por cable</h3><p>Contenido para toda la familia en un solo servicio.</p></article>
+            <article class="feature-card"><i class="fa-solid fa-building" aria-hidden="true"></i><h3>Para negocios</h3><p>Soluciones de comunicación digital para tu empresa.</p></article>
+            <article class="feature-card"><i class="fa-solid fa-headset" aria-hidden="true"></i><h3>Atención cercana</h3><p>Un equipo listo para orientarte cuando lo necesites.</p></article>
+        </div>
+    </section>
 
-    {{>Footer}}
-
-    <script type="module" src="src/main.js"></script>
+    <section class="page-cta">
+        <div class="container">
+            <h2>Conéctate con Alkaravision</h2>
+            <p>Consulta disponibilidad en tu comunidad y elige el plan que mejor se adapte a ti.</p>
+            <a href="cobertura.html" class="cta-button">Ver cobertura <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </div>
+    </section>
+</main>
+{{> Footer}}
+<script type="module" src="src/main.js"></script>
 </body>
-
 </html>

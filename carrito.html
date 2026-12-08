@@ -1,32 +1,126 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="es">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Carrito | Alkaravision</title>
-    <link rel="icon" type="image/jpeg" href="src/assets/img/logo/logo.jpeg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
-    />
-    <link rel="stylesheet" href="src/less/style.less" />
-  </head>
 
-  <body>
-    {{>Header}}
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <main>{{>Carrito}}</main>
+    <meta name="description" content="Consulta los productos y servicios seleccionados en tu carrito de Alkaravision.">
+    <meta name="keywords" content="Alkaravision, carrito de compras, productos, servicios">
+    <meta name="author" content="Alkaravision">
+    <meta name="theme-color" content="#051937">
 
-    {{>Footer}}
+    <meta property="og:title" content="Mi carrito | Alkaravision">
+    <meta property="og:description" content="Consulta tus productos y servicios seleccionados en Alkaravision.">
+    <meta property="og:type" content="website">
+
+    <title>Mi carrito | Alkaravision</title>
+
+    <link rel="icon" type="image/jpeg" href="src/assets/img/logo/logo.jpeg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    {{> Header carrito_class="active"}}
+
+    <main id="contenido-principal">
+
+        <section class="cart-hero" aria-labelledby="titulo-carrito">
+
+            <div class="container">
+
+                <span class="cart-tag">TUS SELECCIONES</span>
+
+                <h1 id="titulo-carrito">Mi carrito</h1>
+
+                <p>
+                    Revisa los productos y servicios que deseas
+                    consultar con Alkaravision.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="cart-section container">
+
+            <div class="cart-container">
+
+                <div class="cart-heading">
+
+                    <div>
+                        <span>RESUMEN DE COMPRA</span>
+                        <h2>Productos seleccionados</h2>
+                    </div>
+
+                    <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+
+                </div>
+
+                <div class="cart-empty">
+
+                    <div class="cart-empty-icon">
+                        <i class="fa-solid fa-basket-shopping" aria-hidden="true"></i>
+                    </div>
+
+                    <h2>Tu carrito está vacío</h2>
+
+                    <p>
+                        Todavía no has agregado productos o servicios.
+                        Explora nuestro catálogo y encuentra lo que necesitas.
+                    </p>
+
+                    <a href="productos.html" class="cart-button">
+                        Explorar productos
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+
+                    <a href="planes.html" class="cart-secondary-link">
+                        Conocer nuestros planes
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="cart-benefits container">
+
+            <article>
+                <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+                <h3>Atención confiable</h3>
+                <p>Estamos comprometidos con nuestros clientes.</p>
+            </article>
+
+            <article>
+                <i class="fa-solid fa-headset" aria-hidden="true"></i>
+                <h3>Asistencia personalizada</h3>
+                <p>Recibe orientación sobre nuestros servicios.</p>
+            </article>
+
+            <article>
+                <i class="fa-solid fa-wifi" aria-hidden="true"></i>
+                <h3>Siempre conectados</h3>
+                <p>Soluciones para mantenerte comunicado.</p>
+            </article>
+
+        </section>
+
+    </main>
+
+    {{> Footer}}
 
     <script type="module" src="src/main.js"></script>
-  </body>
+
+</body>
 </html>

@@ -1,28 +1,87 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contacto | Alkaravision</title>
-    <link rel="icon" type="image/jpeg" href="src/assets/img/logo/logo.jpeg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="src/less/style.less" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contáctanos para consultar planes, productos, cobertura y soporte de Alkaravision.">
+<meta name="keywords" content="Alkaravision, contacto, soporte, WhatsApp, internet">
+<meta name="author" content="Alkaravision">
+<meta name="theme-color" content="#051937">
+<meta property="og:title" content="Contacto | Alkaravision">
+<meta property="og:description" content="Contáctanos para consultar planes, productos, cobertura y soporte de Alkaravision.">
+<meta property="og:type" content="website">
+<title>Contacto | Alkaravision</title>
+<link rel="icon" type="image/jpeg" href="src/assets/img/logo/logo.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
-
 <body>
-    {{>Header contacto_class="active"}}
+{{> Header contacto_class="active"}}
+<main id="contenido-principal">
+    <section class="page-hero" aria-labelledby="titulo-contacto">
+        <div class="container">
+            <span class="page-tag">HABLEMOS</span>
+            <h1 id="titulo-contacto">Contáctanos</h1>
+            <p>Escríbenos y un miembro de nuestro equipo te responderá lo antes posible.</p>
+        </div>
+    </section>
 
-    <main>
-        contacto
-    </main>
+    <section class="container section-block contact-layout" aria-labelledby="titulo-formulario">
+        <div class="contact-info">
+            <span class="section-tag">INFORMACIÓN</span>
+            <h2>Estamos para ayudarte</h2>
+            <ul>
+                <li><i class="fa-solid fa-phone" aria-hidden="true"></i><span>+504 9999-9999</span></li>
+                <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><span>contacto@alkaravision.com</span></li>
+                <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>San Lucas, Honduras</span></li>
+                <li><i class="fa-solid fa-clock" aria-hidden="true"></i><span>Lunes - Sábado, 8:00 AM - 5:00 PM</span></li>
+            </ul>
+        </div>
 
-    {{>Footer}}
-
-    <script type="module" src="src/main.js"></script>
+        <div class="contact-form-box">
+            <h2 id="titulo-formulario">Envíanos un mensaje</h2>
+            <form id="contactForm" novalidate>
+                <div class="form-group">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" autocomplete="name" aria-describedby="nombreError" required>
+                    <small class="error-message" id="nombreError" role="alert"></small>
+                </div>
+                <div class="form-group">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" autocomplete="email" aria-describedby="emailError" required>
+                    <small class="error-message" id="emailError" role="alert"></small>
+                </div>
+                <div class="form-group">
+                    <label for="telefono">Teléfono (opcional)</label>
+                    <input type="tel" id="telefono" name="telefono" autocomplete="tel" aria-describedby="telefonoError">
+                    <small class="error-message" id="telefonoError" role="alert"></small>
+                </div>
+                <div class="form-group">
+                    <label for="interes">¿Qué te interesa?</label>
+                    <select id="interes" name="interes" aria-describedby="interesError" required>
+                        <option value="">Selecciona una opción</option>
+                        <option>Internet Residencial</option>
+                        <option>Internet + Cable</option>
+                        <option>Internet para Negocios</option>
+                        <option>Productos y equipos</option>
+                        <option>Soporte técnico</option>
+                    </select>
+                    <small class="error-message" id="interesError" role="alert"></small>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" aria-describedby="mensajeError" required></textarea>
+                    <small class="error-message" id="mensajeError" role="alert"></small>
+                </div>
+                <button type="submit" class="form-button">Enviar mensaje <i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
+                <p class="login-message" id="contactMessage" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </section>
+</main>
+{{> Footer}}
+<script type="module" src="src/main.js"></script>
 </body>
-
 </html>

@@ -1,266 +1,174 @@
+
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Encuentra ayuda y soporte técnico para tus servicios de internet y televisión por cable de Alkaravision.">
+    <meta name="keywords" content="Alkaravision, soporte técnico, ayuda, internet, televisión">
+    <meta name="author" content="Alkaravision">
+    <meta name="theme-color" content="#051937">
+
+    <meta property="og:title" content="Soporte técnico | Alkaravision">
+    <meta property="og:description" content="Estamos para ayudarte con tus servicios de conectividad.">
+    <meta property="og:type" content="website">
+
     <title>Soporte técnico | Alkaravision</title>
+
+    <link rel="icon" type="image/jpeg" href="src/assets/img/logo/logo.jpeg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="src/less/style.less" />
-    <link rel="stylesheet" href="src/less/soporte.less" />
+
 </head>
 
 <body>
-    {{>Header soporte_class="active"}}
 
-    <main class="soporte">
+    {{> Header soporte_class="active"}}
 
-        <section class="sp-hero">
-            <div class="container text-center position-relative">
-                <span class="sp-badge"><i class="fa-solid fa-headset"></i> Centro de ayuda</span>
-                <h1>Soporte <span>técnico</span></h1>
-                <p>Más que Internet, conectamos personas. Cuéntanos qué pasa y te ayudamos a resolverlo lo más pronto posible.</p>
-                <div class="sp-hero-botones">
-                    <a href="tel:+50499999999" class="sp-btn sp-btn-azul"><i class="fa-solid fa-phone"></i>Llamar ahora</a>
-                    <a href="https://wa.me/50499999999" target="_blank" class="sp-btn sp-btn-verde"><i class="fa-brands fa-whatsapp"></i>WhatsApp</a>
-                </div>
-                <p class="sp-horario"><i class="fa-solid fa-clock"></i>Lunes - Sábado 8:00 AM - 5:00 PM</p>
+    <main id="contenido-principal">
+
+        <section class="support-hero" aria-labelledby="titulo-soporte">
+
+            <div class="container">
+
+                <span class="support-tag">ESTAMOS PARA AYUDARTE</span>
+
+                <h1 id="titulo-soporte">
+                    ¿Necesitas ayuda?
+                </h1>
+
+                <p>
+                    En Alkaravision queremos ofrecerte la mejor experiencia.
+                    Encuentra orientación para resolver tus dudas sobre
+                    nuestros servicios.
+                </p>
+
+                <a href="contacto.html" class="support-button">
+                    Contactar con nosotros
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+
             </div>
+
         </section>
 
-        <section class="sp-seccion" id="atencion">
-            <div class="container">
-                <h2 class="sp-titulo text-center">Atención al cliente</h2>
-                <p class="sp-subtitulo text-center">Escoge la forma que te quede mejor para comunicarte con nosotros.</p>
+        <section class="support-section container">
 
-                <div class="row g-4">
-                    <div class="col-12 col-md-6 col-lg-3">
-                        <div class="sp-card">
-                            <div class="sp-icono"><i class="fa-solid fa-phone"></i></div>
-                            <h5>Llámanos</h5>
-                            <p>+504 9999-9999</p>
-                        </div>
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-3">
-                        <div class="sp-card">
-                            <div class="sp-icono verde"><i class="fa-brands fa-whatsapp"></i></div>
-                            <h5>WhatsApp</h5>
-                            <p>Escríbenos y te respondemos rápido.</p>
-                            <a href="https://wa.me/50499999999" target="_blank" class="sp-btn sp-btn-verde">Abrir chat</a>
-                        </div>
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-3">
-                        <div class="sp-card">
-                            <div class="sp-icono"><i class="fa-solid fa-envelope"></i></div>
-                            <h5>Correo</h5>
-                            <p class="text-break">contacto@alkaravision.com</p>
-                        </div>
-                    </div>
-                    <div class="col-12 col-md-6 col-lg-3">
-                        <div class="sp-card">
-                            <div class="sp-icono"><i class="fa-solid fa-clock"></i></div>
-                            <h5>Horario</h5>
-                            <p>Lunes a Sábado<br>8:00 AM - 5:00 PM</p>
-                        </div>
-                    </div>
-                </div>
+            <div class="section-heading">
+
+                <span>ATENCIÓN AL CLIENTE</span>
+
+                <h2>¿En qué podemos ayudarte?</h2>
+
+                <p>
+                    Conoce algunas de las consultas más frecuentes
+                    relacionadas con nuestros servicios.
+                </p>
+
             </div>
+
+            <div class="support-grid">
+
+                <article class="support-card">
+
+                    <div class="support-icon">
+                        <i class="fa-solid fa-wifi" aria-hidden="true"></i>
+                    </div>
+
+                    <h3>Problemas de internet</h3>
+
+                    <p>
+                        Orientación sobre inconvenientes de conexión,
+                        navegación y funcionamiento de tu servicio.
+                    </p>
+
+                    <a href="contacto.html">
+                        Solicitar asistencia
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+
+                </article>
+
+                <article class="support-card">
+
+                    <div class="support-icon">
+                        <i class="fa-solid fa-tv" aria-hidden="true"></i>
+                    </div>
+
+                    <h3>Televisión por cable</h3>
+
+                    <p>
+                        Información y asistencia relacionada con
+                        el funcionamiento de tu servicio de televisión.
+                    </p>
+
+                    <a href="contacto.html">
+                        Solicitar asistencia
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+
+                </article>
+
+                <article class="support-card">
+
+                    <div class="support-icon">
+                        <i class="fa-solid fa-file-invoice-dollar" aria-hidden="true"></i>
+                    </div>
+
+                    <h3>Consultas de servicio</h3>
+
+                    <p>
+                        Resuelve tus dudas sobre planes, contratación
+                        y disponibilidad de nuestros servicios.
+                    </p>
+
+                    <a href="contacto.html">
+                        Realizar consulta
+                        <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    </a>
+
+                </article>
+
+            </div>
+
         </section>
 
-        <section class="sp-oscuro" id="remoto">
-            <div class="container">
-                <h2 class="sp-titulo text-center">Soporte remoto</h2>
-                <p class="sp-subtitulo text-center">Muchos problemas se resuelven sin que salgas de tu casa. Prueba estos pasos antes de llamarnos.</p>
+        <section class="support-cta">
 
-                <div class="row g-4">
-                    <div class="col-12 col-md-4">
-                        <div class="sp-paso">
-                            <span class="sp-numero">1</span>
-                            <h5>Reinicia el router</h5>
-                            <p>Desconéctalo de la corriente 30 segundos, vuelve a conectarlo y espera unos 2 minutos.</p>
-                        </div>
-                    </div>
-                    <div class="col-12 col-md-4">
-                        <div class="sp-paso">
-                            <span class="sp-numero">2</span>
-                            <h5>Revisa los cables</h5>
-                            <p>Verifica que el cable de fibra o de red esté bien conectado y sin dobleces.</p>
-                        </div>
-                    </div>
-                    <div class="col-12 col-md-4">
-                        <div class="sp-paso">
-                            <span class="sp-numero">3</span>
-                            <h5>Llama a soporte</h5>
-                            <p>Si sigue igual, nuestro equipo te ayuda por teléfono o WhatsApp a revisar tu conexión.</p>
-                        </div>
-                    </div>
+            <div class="container">
+
+                <div class="support-cta-icon">
+                    <i class="fa-solid fa-headset" aria-hidden="true"></i>
                 </div>
+
+                <h2>Estamos listos para escucharte</h2>
+
+                <p>
+                    Si necesitas más información o asistencia,
+                    comunícate con nuestro equipo.
+                </p>
+
+                <a href="contacto.html" class="support-cta-button">
+                    Ir a contacto
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+
             </div>
-        </section>
 
-        <section class="sp-seccion sp-claro" id="visitas">
-            <div class="container">
-                <h2 class="sp-titulo text-center">Visitas técnicas</h2>
-                <p class="sp-subtitulo text-center">Si el problema no se resolvió de forma remota, programa una visita y un técnico va a tu casa.</p>
-
-                <div class="row g-4">
-                    <div class="col-12 col-lg-5">
-                        <div class="sp-info">
-                            <h3>¿Cómo funciona?</h3>
-                            <p>Llena el formulario y nuestro equipo te llama para confirmar el día y la hora de la visita.</p>
-                            <ul>
-                                <li><i class="fa-solid fa-pen"></i><span>Llenas la solicitud</span></li>
-                                <li><i class="fa-solid fa-phone-volume"></i><span>Te llamamos para confirmar</span></li>
-                                <li><i class="fa-solid fa-screwdriver-wrench"></i><span>El técnico llega a tu casa</span></li>
-                                <li><i class="fa-solid fa-location-dot"></i><span>Atendemos 7 municipios</span></li>
-                            </ul>
-                        </div>
-                    </div>
-
-                    <div class="col-12 col-lg-7">
-                        <div class="sp-form">
-                            <div class="row g-3">
-                                <div class="col-12 col-md-6">
-                                    <label for="nombre" class="form-label">Nombre completo</label>
-                                    <input type="text" class="form-control" id="nombre" placeholder="Tu nombre">
-                                </div>
-                                <div class="col-12 col-md-6">
-                                    <label for="telefono" class="form-label">Teléfono</label>
-                                    <input type="tel" class="form-control" id="telefono" placeholder="9999-9999">
-                                </div>
-                                <div class="col-12 col-md-6">
-                                    <label for="municipio" class="form-label">Municipio</label>
-                                    <select class="form-select" id="municipio">
-                                        <option selected disabled>Selecciona</option>
-                                        <option>San Lucas</option>
-                                        <option>Morolica</option>
-                                        <option>San Antonio de Flores</option>
-                                        <option>Yauyupe</option>
-                                        <option>Maraita</option>
-                                        <option>Mandasta</option>
-                                        <option>Manzaragua</option>
-                                    </select>
-                                </div>
-                                <div class="col-12 col-md-6">
-                                    <label for="problema" class="form-label">Tipo de problema</label>
-                                    <select class="form-select" id="problema">
-                                        <option selected disabled>Selecciona</option>
-                                        <option>Internet lento</option>
-                                        <option>Sin señal de internet</option>
-                                        <option>Problema con la televisión por cable</option>
-                                        <option>Falla en el router o decodificador</option>
-                                        <option>Otro</option>
-                                    </select>
-                                </div>
-                                <div class="col-12">
-                                    <label for="direccion" class="form-label">Dirección</label>
-                                    <input type="text" class="form-control" id="direccion" placeholder="Barrio, colonia o referencia">
-                                </div>
-                                <div class="col-12">
-                                    <label for="descripcion" class="form-label">Describe el problema</label>
-                                    <textarea class="form-control" id="descripcion" rows="4" placeholder="Cuéntanos qué está pasando"></textarea>
-                                </div>
-                                <div class="col-12 text-center">
-                                    <button type="button" class="sp-btn">Solicitar visita</button>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="sp-seccion" id="faq">
-            <div class="container">
-                <div class="row justify-content-center">
-                    <div class="col-12 col-lg-8">
-                        <h2 class="sp-titulo text-center">Preguntas frecuentes</h2>
-                        <p class="sp-subtitulo text-center">Las dudas que más nos hacen nuestros clientes.</p>
-
-                        <div class="accordion sp-acordeon" id="accordionFaq">
-                            <div class="accordion-item">
-                                <h2 class="accordion-header">
-                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
-                                        ¿Por qué mi internet está lento?
-                                    </button>
-                                </h2>
-                                <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#accordionFaq">
-                                    <div class="accordion-body">
-                                        Puede ser por muchos dispositivos conectados al mismo tiempo, estar lejos del router o por una falla temporal. Reinicia el router y acércate a él. Si sigue lento, contáctanos.
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item">
-                                <h2 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
-                                        ¿Qué hago si no tengo señal de internet?
-                                    </button>
-                                </h2>
-                                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
-                                    <div class="accordion-body">
-                                        Revisa que el router esté encendido y los cables bien conectados. Si las luces indicadoras están apagadas o en rojo, llámanos para atenderte.
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item">
-                                <h2 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
-                                        ¿Cómo cambio la contraseña del WiFi?
-                                    </button>
-                                </h2>
-                                <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
-                                    <div class="accordion-body">
-                                        Puedes solicitarlo por teléfono o WhatsApp y te ayudamos a cambiarla de forma segura.
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item">
-                                <h2 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
-                                        ¿Cuánto tarda una visita técnica?
-                                    </button>
-                                </h2>
-                                <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
-                                    <div class="accordion-body">
-                                        Después de solicitar la visita, te llamamos para confirmar el día y la hora según el horario de atención y tu municipio.
-                                    </div>
-                                </div>
-                            </div>
-
-                            <div class="accordion-item">
-                                <h2 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
-                                        ¿En qué municipios tienen cobertura?
-                                    </button>
-                                </h2>
-                                <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
-                                    <div class="accordion-body">
-                                        Atendemos San Lucas, Morolica, San Antonio de Flores, Yauyupe, Maraita, Mandasta y Manzaragua.
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section class="sp-cta">
-            <div class="container">
-                <h2>¿Aún necesitas ayuda?</h2>
-                <p>Nuestro equipo está listo para atenderte de lunes a sábado.</p>
-                <a href="https://wa.me/50499999999" target="_blank" class="sp-btn sp-btn-verde"><i class="fa-brands fa-whatsapp"></i>Escríbenos por WhatsApp</a>
-            </div>
         </section>
 
     </main>
 
-    {{>Footer}}
+    {{> Footer}}
 
     <script type="module" src="src/main.js"></script>
-</body>
 
+</body>
 </html>
