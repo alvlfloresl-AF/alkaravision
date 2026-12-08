@@ -1,28 +1,57 @@
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cobertura | Alkaravision</title>
-    <link rel="icon" type="image/jpeg" href="src/assets/img/logo/logo.jpeg" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="src/less/style.less" />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cobertura - Alkaravision</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" />
+  <link rel="stylesheet" href="/src/less/style.less" />
 </head>
-
 <body>
-    {{>Header cobertura_class="active"}}
+  {{>Header activeCobertura=true}}
 
-    <main>
-        cobertura
-    </main>
+  <main class="cobertura-page">
+    <section class="cobertura-hero">
+      <div class="container">
+        <h1>Cobertura</h1>
+        <p>Estamos expandiendo nuestra red cada mes. Revisa si ya llegamos a tu comunidad.</p>
+      </div>
+    </section>
 
-    {{>Footer}}
+    <section class="cobertura-zonas">
+      <div class="container">
+        <div class="cobertura-encabezado">
+          <span class="cobertura-kicker">{{subtituloSeccion}}</span>
+          <h2>{{tituloSeccion}}</h2>
+        </div>
 
-    <script type="module" src="src/main.js"></script>
+        <div class="cobertura-layout">
+          <div class="cobertura-media">
+            <img src="{{imagenUrl}}" alt="{{imagenAlt}}" />
+          </div>
+
+          <div class="cobertura-panel">
+            <h3>{{tituloLista}}</h3>
+            <ul class="lista-zonas">
+              {{#each zonas}}
+              <li>
+                <i class="fa-solid fa-location-dot"></i>
+                <span>{{nombre}}</span>
+              </li>
+              {{/each}}
+            </ul>
+            <button type="button" class="btn-consultar-zona" id="btnConsultarZona">
+              {{textoBoton}}
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  {{>Footer}}
+
+  <script type="module" src="/src/js/cobertura.js"></script>
 </body>
-
 </html>
